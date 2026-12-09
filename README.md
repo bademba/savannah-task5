@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# savannah-task5
-Infrastructure as code (IaC)
-=======
 # Savannah Azure Infrastructure
 
 Independent Terraform repository for the Savannah PHP/MySQL helpdesk application. This repository is a sibling of the application repository and does not contain or modify its source.
@@ -65,4 +61,3 @@ The edge VM redirects HTTP to HTTPS and reverse-proxies to the app VM. Its initi
 This repository provisions infrastructure only. It leaves the application repository and its Git history untouched. No Terraform apply is run automatically.
 
 The private app VM has a system-assigned managed identity for future service-to-service authentication. This configuration does not create Azure RBAC role assignments because the scoped Contributor identity cannot create them. If the app later reads blobs, have an authorized administrator grant Storage Blob Data Contributor at the narrowest required storage scope.
->>>>>>> 706ca27 (Infrastructure provisioning)
